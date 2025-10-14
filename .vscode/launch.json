@@ -1,0 +1,26 @@
+{
+  "version": "0.2.0",
+  "compounds": [{
+    "name": "MERN: Server + Client",
+    "configurations": ["Server: Debug", "Client: Chrome"]
+  }],
+  "configurations": [
+    {
+      "type": "node",
+      "request": "launch",
+      "name": "Server: Debug",
+      "cwd": "/server",
+      "runtimeExecutable": "npm",
+      "runtimeArgs": ["run", "dev"],
+      "console": "integratedTerminal",
+      "skipFiles": ["<node_internals>/**"],
+      "envFile": "/server/.env"
+    },
+    {
+      "type": "pwa-chrome",
+      "request": "launch",
+      "name": "Client: Chrome",
+      "url": "http://localhost:5173"
+    }
+  ]
+}
