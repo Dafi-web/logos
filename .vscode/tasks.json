@@ -1,0 +1,16 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "server: dev",
+      "type": "shell",
+      "options": { "cwd": "/server" },
+      "command": "npm run dev"
+    },
+    {
+      "label": "client: dev",
+      "type": "shell",
+      "options": { "cwd": "/client" },
+      "command": "npm run dev"
+    }
+  ]
